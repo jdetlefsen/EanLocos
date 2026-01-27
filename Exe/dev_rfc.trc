@@ -1,0 +1,604 @@
+
+**** ERROR file opened at 20240710 164553 Hora de verano romance, SAP-REL 720,0,618 RFC-VER 3 1508269 MT-SL
+T:3536 Error in program 'wdtst64_user': ======> CPIC-CALL: 'CMRCV : rc=20
+
+LOCATION    CPIC (TCP/IP) on local host
+ERROR       connection to partner '172.17.2.238:3300' broken
+TIME        Wed Jul 10 16:45:53 2024
+RELEASE     720
+COMPONENT   NI (network interface)
+VERSION     40
+RC          -6
+MODULE      nixxi.cpp
+LINE        5082
+DETAIL      NiIRead: P=172.17.2.238:3300; L=192.168.168.1:50928
+SYSTEM CALL recv
+ERRNO       10054
+ERRNO TEXT  WSAECONNRESET: Connection reset by peer
+COUNTER     5
+
+T:3536 Error in program 'wdtst64_user': Error RFCIO_ERROR_MESSAGE in abrfcio.c : 1972
+T:3536 Error in program 'wdtst64_user': <* RfcReceive [6] : returns 3:RFC_SYS_EXCEPTION
+T:3536 Error in program 'wdtst64_user': <* RfcCallReceive [6] : returns 3:RFC_SYS_EXCEPTION
+T:3536 Error in program 'wdtst64_user': <* RfcCall [6] : returns 1:RFC_FAILURE
+T:3536 Error in program 'wdtst64_user': <* RfcCallReceive [6] : returns 1:RFC_FAILURE
+
+**** ERROR file opened at 20240711 085350 Hora de verano romance, SAP-REL 720,0,618 RFC-VER 3 1508269 MT-SL
+T:25960 Error in program 'EAN_Locos': ======> CPIC-CALL: 'CMRCV : rc=20
+
+LOCATION    CPIC (TCP/IP) on local host JDetlefsen
+ERROR       connection to partner '172.17.2.238:3300' broken
+TIME        Thu Jul 11 08:53:50 2024
+RELEASE     720
+COMPONENT   NI (network interface)
+VERSION     40
+RC          -6
+MODULE      nixxi.cpp
+LINE        5082
+DETAIL      NiIRead: P=172.17.2.238:3300; L=192.168.168.1:54024
+SYSTEM CALL recv
+ERRNO       10054
+ERRNO TEXT  WSAECONNRESET: Connection reset by peer
+COUNTER     5
+
+T:25960 Error in program 'EAN_Locos': Error RFCIO_ERROR_MESSAGE in abrfcio.c : 1972
+T:25960 Error in program 'EAN_Locos': <* RfcReceive [1] : returns 3:RFC_SYS_EXCEPTION
+T:25960 Error in program 'EAN_Locos': <* RfcCallReceive [1] : returns 3:RFC_SYS_EXCEPTION
+T:25960 Error in program 'EAN_Locos': <* RfcCall [1] : returns 1:RFC_FAILURE
+T:25960 Error in program 'EAN_Locos': <* RfcCallReceive [1] : returns 1:RFC_FAILURE
+T:25960 Error in program 'EAN_Locos': <* RfcCall [1] : returns 1:RFC_FAILURE
+T:25960 Error in program 'EAN_Locos': <* RfcCallReceive [1] : returns 1:RFC_FAILURE
+T:25960 Error in program 'EAN_Locos': <* RfcCall [1] : returns 1:RFC_FAILURE
+T:25960 Error in program 'EAN_Locos': <* RfcCallReceive [1] : returns 1:RFC_FAILURE
+T:25960 Error in program 'EAN_Locos': <* RfcCall [1] : returns 1:RFC_FAILURE
+T:25960 Error in program 'EAN_Locos': <* RfcCallReceive [1] : returns 1:RFC_FAILURE
+T:25960 Error in program 'EAN_Locos': <* RfcCall [1] : returns 1:RFC_FAILURE
+T:25960 Error in program 'EAN_Locos': <* RfcCallReceive [1] : returns 1:RFC_FAILURE
+T:25960 Error in program 'EAN_Locos': <* RfcCall [1] : returns 1:RFC_FAILURE
+T:25960 Error in program 'EAN_Locos': <* RfcCallReceive [1] : returns 1:RFC_FAILURE
+T:25960 Error in program 'EAN_Locos': <* RfcCall [1] : returns 1:RFC_FAILURE
+T:25960 Error in program 'EAN_Locos': <* RfcCallReceive [1] : returns 1:RFC_FAILURE
+T:25960 Error in program 'EAN_Locos': <* RfcCall [1] : returns 1:RFC_FAILURE
+T:25960 Error in program 'EAN_Locos': <* RfcCallReceive [1] : returns 1:RFC_FAILURE
+T:25960 Error in program 'EAN_Locos': <* RfcCall [1] : returns 1:RFC_FAILURE
+T:25960 Error in program 'EAN_Locos': <* RfcCallReceive [1] : returns 1:RFC_FAILURE
+T:25960 Error in program 'EAN_Locos': <* RfcCall [1] : returns 1:RFC_FAILURE
+T:25960 Error in program 'EAN_Locos': <* RfcCallReceive [1] : returns 1:RFC_FAILURE
+T:25960 Error in program 'EAN_Locos': <* RfcCall [1] : returns 1:RFC_FAILURE
+T:25960 Error in program 'EAN_Locos': <* RfcCallReceive [1] : returns 1:RFC_FAILURE
+T:25960 Error in program 'EAN_Locos': <* RfcCall [1] : returns 1:RFC_FAILURE
+T:25960 Error in program 'EAN_Locos': <* RfcCallReceive [1] : returns 1:RFC_FAILURE
+T:25960 Error in program 'EAN_Locos': <* RfcCall [1] : returns 1:RFC_FAILURE
+T:25960 Error in program 'EAN_Locos': <* RfcCallReceive [1] : returns 1:RFC_FAILURE
+T:25960 Error in program 'EAN_Locos': <* RfcCall [1] : returns 1:RFC_FAILURE
+T:25960 Error in program 'EAN_Locos': <* RfcCallReceive [1] : returns 1:RFC_FAILURE
+T:25960 Error in program 'EAN_Locos': <* RfcCall [1] : returns 1:RFC_FAILURE
+T:25960 Error in program 'EAN_Locos': <* RfcCallReceive [1] : returns 1:RFC_FAILURE
+T:25960 Error in program 'EAN_Locos': <* RfcCall [1] : returns 1:RFC_FAILURE
+T:25960 Error in program 'EAN_Locos': <* RfcCallReceive [1] : returns 1:RFC_FAILURE
+T:25960 Error in program 'EAN_Locos': <* RfcCall [1] : returns 1:RFC_FAILURE
+T:25960 Error in program 'EAN_Locos': <* RfcCallReceive [1] : returns 1:RFC_FAILURE
+T:25960 Error in program 'EAN_Locos': <* RfcCall [1] : returns 1:RFC_FAILURE
+T:25960 Error in program 'EAN_Locos': <* RfcCallReceive [1] : returns 1:RFC_FAILURE
+T:25960 Error in program 'EAN_Locos': <* RfcCall [1] : returns 1:RFC_FAILURE
+T:25960 Error in program 'EAN_Locos': <* RfcCallReceive [1] : returns 1:RFC_FAILURE
+T:25960 Error in program 'EAN_Locos': <* RfcCall [1] : returns 1:RFC_FAILURE
+T:25960 Error in program 'EAN_Locos': <* RfcCallReceive [1] : returns 1:RFC_FAILURE
+T:25960 Error in program 'EAN_Locos': <* RfcCall [1] : returns 1:RFC_FAILURE
+T:25960 Error in program 'EAN_Locos': <* RfcCallReceive [1] : returns 1:RFC_FAILURE
+T:25960 Error in program 'EAN_Locos': <* RfcCall [1] : returns 1:RFC_FAILURE
+T:25960 Error in program 'EAN_Locos': <* RfcCallReceive [1] : returns 1:RFC_FAILURE
+T:25960 Error in program 'EAN_Locos': <* RfcCall [1] : returns 1:RFC_FAILURE
+T:25960 Error in program 'EAN_Locos': <* RfcCallReceive [1] : returns 1:RFC_FAILURE
+T:25960 Error in program 'EAN_Locos': <* RfcCall [1] : returns 1:RFC_FAILURE
+T:25960 Error in program 'EAN_Locos': <* RfcCallReceive [1] : returns 1:RFC_FAILURE
+T:25960 Error in program 'EAN_Locos': <* RfcCall [1] : returns 1:RFC_FAILURE
+T:25960 Error in program 'EAN_Locos': <* RfcCallReceive [1] : returns 1:RFC_FAILURE
+T:25960 Error in program 'EAN_Locos': <* RfcCall [1] : returns 1:RFC_FAILURE
+T:25960 Error in program 'EAN_Locos': <* RfcCallReceive [1] : returns 1:RFC_FAILURE
+T:25960 Error in program 'EAN_Locos': <* RfcCall [1] : returns 1:RFC_FAILURE
+T:25960 Error in program 'EAN_Locos': <* RfcCallReceive [1] : returns 1:RFC_FAILURE
+T:25960 Error in program 'EAN_Locos': <* RfcCall [1] : returns 1:RFC_FAILURE
+T:25960 Error in program 'EAN_Locos': <* RfcCallReceive [1] : returns 1:RFC_FAILURE
+T:25960 Error in program 'EAN_Locos': <* RfcCall [1] : returns 1:RFC_FAILURE
+T:25960 Error in program 'EAN_Locos': <* RfcCallReceive [1] : returns 1:RFC_FAILURE
+T:25960 Error in program 'EAN_Locos': <* RfcCall [1] : returns 1:RFC_FAILURE
+T:25960 Error in program 'EAN_Locos': <* RfcCallReceive [1] : returns 1:RFC_FAILURE
+T:25960 Error in program 'EAN_Locos': <* RfcCall [1] : returns 1:RFC_FAILURE
+T:25960 Error in program 'EAN_Locos': <* RfcCallReceive [1] : returns 1:RFC_FAILURE
+T:25960 Error in program 'EAN_Locos': <* RfcCall [1] : returns 1:RFC_FAILURE
+T:25960 Error in program 'EAN_Locos': <* RfcCallReceive [1] : returns 1:RFC_FAILURE
+T:25960 Error in program 'EAN_Locos': <* RfcCall [1] : returns 1:RFC_FAILURE
+T:25960 Error in program 'EAN_Locos': <* RfcCallReceive [1] : returns 1:RFC_FAILURE
+T:25960 Error in program 'EAN_Locos': <* RfcCall [1] : returns 1:RFC_FAILURE
+T:25960 Error in program 'EAN_Locos': <* RfcCallReceive [1] : returns 1:RFC_FAILURE
+T:25960 Error in program 'EAN_Locos': <* RfcCall [1] : returns 1:RFC_FAILURE
+T:25960 Error in program 'EAN_Locos': <* RfcCallReceive [1] : returns 1:RFC_FAILURE
+T:25960 Error in program 'EAN_Locos': <* RfcCall [1] : returns 1:RFC_FAILURE
+T:25960 Error in program 'EAN_Locos': <* RfcCallReceive [1] : returns 1:RFC_FAILURE
+T:25960 Error in program 'EAN_Locos': <* RfcCall [1] : returns 1:RFC_FAILURE
+T:25960 Error in program 'EAN_Locos': <* RfcCallReceive [1] : returns 1:RFC_FAILURE
+T:25960 Error in program 'EAN_Locos': <* RfcCall [1] : returns 1:RFC_FAILURE
+T:25960 Error in program 'EAN_Locos': <* RfcCallReceive [1] : returns 1:RFC_FAILURE
+T:25960 Error in program 'EAN_Locos': <* RfcCall [1] : returns 1:RFC_FAILURE
+T:25960 Error in program 'EAN_Locos': <* RfcCallReceive [1] : returns 1:RFC_FAILURE
+T:25960 Error in program 'EAN_Locos': <* RfcCall [1] : returns 1:RFC_FAILURE
+T:25960 Error in program 'EAN_Locos': <* RfcCallReceive [1] : returns 1:RFC_FAILURE
+T:25960 Error in program 'EAN_Locos': <* RfcCall [1] : returns 1:RFC_FAILURE
+T:25960 Error in program 'EAN_Locos': <* RfcCallReceive [1] : returns 1:RFC_FAILURE
+T:25960 Error in program 'EAN_Locos': <* RfcCall [1] : returns 1:RFC_FAILURE
+T:25960 Error in program 'EAN_Locos': <* RfcCallReceive [1] : returns 1:RFC_FAILURE
+T:25960 Error in program 'EAN_Locos': <* RfcCall [1] : returns 1:RFC_FAILURE
+T:25960 Error in program 'EAN_Locos': <* RfcCallReceive [1] : returns 1:RFC_FAILURE
+T:25960 Error in program 'EAN_Locos': <* RfcCall [1] : returns 1:RFC_FAILURE
+T:25960 Error in program 'EAN_Locos': <* RfcCallReceive [1] : returns 1:RFC_FAILURE
+T:25960 Error in program 'EAN_Locos': <* RfcCall [1] : returns 1:RFC_FAILURE
+T:25960 Error in program 'EAN_Locos': <* RfcCallReceive [1] : returns 1:RFC_FAILURE
+T:25960 Error in program 'EAN_Locos': <* RfcCall [1] : returns 1:RFC_FAILURE
+T:25960 Error in program 'EAN_Locos': <* RfcCallReceive [1] : returns 1:RFC_FAILURE
+T:25960 Error in program 'EAN_Locos': <* RfcCall [1] : returns 1:RFC_FAILURE
+T:25960 Error in program 'EAN_Locos': <* RfcCallReceive [1] : returns 1:RFC_FAILURE
+T:25960 Error in program 'EAN_Locos': <* RfcCall [1] : returns 1:RFC_FAILURE
+T:25960 Error in program 'EAN_Locos': <* RfcCallReceive [1] : returns 1:RFC_FAILURE
+T:25960 Error in program 'EAN_Locos': <* RfcCall [1] : returns 1:RFC_FAILURE
+T:25960 Error in program 'EAN_Locos': <* RfcCallReceive [1] : returns 1:RFC_FAILURE
+T:25960 Error in program 'EAN_Locos': <* RfcCall [1] : returns 1:RFC_FAILURE
+T:25960 Error in program 'EAN_Locos': <* RfcCallReceive [1] : returns 1:RFC_FAILURE
+T:25960 Error in program 'EAN_Locos': <* RfcCall [1] : returns 1:RFC_FAILURE
+T:25960 Error in program 'EAN_Locos': <* RfcCallReceive [1] : returns 1:RFC_FAILURE
+T:25960 Error in program 'EAN_Locos': <* RfcCall [1] : returns 1:RFC_FAILURE
+T:25960 Error in program 'EAN_Locos': <* RfcCallReceive [1] : returns 1:RFC_FAILURE
+T:25960 Error in program 'EAN_Locos': <* RfcCall [1] : returns 1:RFC_FAILURE
+T:25960 Error in program 'EAN_Locos': <* RfcCallReceive [1] : returns 1:RFC_FAILURE
+T:25960 Error in program 'EAN_Locos': <* RfcCall [1] : returns 1:RFC_FAILURE
+T:25960 Error in program 'EAN_Locos': <* RfcCallReceive [1] : returns 1:RFC_FAILURE
+T:25960 Error in program 'EAN_Locos': <* RfcCall [1] : returns 1:RFC_FAILURE
+T:25960 Error in program 'EAN_Locos': <* RfcCallReceive [1] : returns 1:RFC_FAILURE
+T:25960 Error in program 'EAN_Locos': <* RfcCall [1] : returns 1:RFC_FAILURE
+T:25960 Error in program 'EAN_Locos': <* RfcCallReceive [1] : returns 1:RFC_FAILURE
+T:25960 Error in program 'EAN_Locos': <* RfcCall [1] : returns 1:RFC_FAILURE
+T:25960 Error in program 'EAN_Locos': <* RfcCallReceive [1] : returns 1:RFC_FAILURE
+T:25960 Error in program 'EAN_Locos': <* RfcCall [1] : returns 1:RFC_FAILURE
+T:25960 Error in program 'EAN_Locos': <* RfcCallReceive [1] : returns 1:RFC_FAILURE
+T:25960 Error in program 'EAN_Locos': <* RfcCall [1] : returns 1:RFC_FAILURE
+T:25960 Error in program 'EAN_Locos': <* RfcCallReceive [1] : returns 1:RFC_FAILURE
+T:25960 Error in program 'EAN_Locos': <* RfcCall [1] : returns 1:RFC_FAILURE
+T:25960 Error in program 'EAN_Locos': <* RfcCallReceive [1] : returns 1:RFC_FAILURE
+T:25960 Error in program 'EAN_Locos': <* RfcCall [1] : returns 1:RFC_FAILURE
+T:25960 Error in program 'EAN_Locos': <* RfcCallReceive [1] : returns 1:RFC_FAILURE
+T:25960 Error in program 'EAN_Locos': <* RfcCall [1] : returns 1:RFC_FAILURE
+T:25960 Error in program 'EAN_Locos': <* RfcCallReceive [1] : returns 1:RFC_FAILURE
+T:25960 Error in program 'EAN_Locos': <* RfcCall [1] : returns 1:RFC_FAILURE
+T:25960 Error in program 'EAN_Locos': <* RfcCallReceive [1] : returns 1:RFC_FAILURE
+T:25960 Error in program 'EAN_Locos': <* RfcCall [1] : returns 1:RFC_FAILURE
+T:25960 Error in program 'EAN_Locos': <* RfcCallReceive [1] : returns 1:RFC_FAILURE
+T:25960 Error in program 'EAN_Locos': <* RfcCall [1] : returns 1:RFC_FAILURE
+T:25960 Error in program 'EAN_Locos': <* RfcCallReceive [1] : returns 1:RFC_FAILURE
+T:25960 Error in program 'EAN_Locos': <* RfcCall [1] : returns 1:RFC_FAILURE
+T:25960 Error in program 'EAN_Locos': <* RfcCallReceive [1] : returns 1:RFC_FAILURE
+T:25960 Error in program 'EAN_Locos': <* RfcCall [1] : returns 1:RFC_FAILURE
+T:25960 Error in program 'EAN_Locos': <* RfcCallReceive [1] : returns 1:RFC_FAILURE
+T:25960 Error in program 'EAN_Locos': <* RfcCall [1] : returns 1:RFC_FAILURE
+T:25960 Error in program 'EAN_Locos': <* RfcCallReceive [1] : returns 1:RFC_FAILURE
+T:25960 Error in program 'EAN_Locos': <* RfcCall [1] : returns 1:RFC_FAILURE
+T:25960 Error in program 'EAN_Locos': <* RfcCallReceive [1] : returns 1:RFC_FAILURE
+T:25960 Error in program 'EAN_Locos': <* RfcCall [1] : returns 1:RFC_FAILURE
+T:25960 Error in program 'EAN_Locos': <* RfcCallReceive [1] : returns 1:RFC_FAILURE
+T:25960 Error in program 'EAN_Locos': <* RfcCall [1] : returns 1:RFC_FAILURE
+T:25960 Error in program 'EAN_Locos': <* RfcCallReceive [1] : returns 1:RFC_FAILURE
+
+**** ERROR file opened at 20240717 093720 Hora de verano romance, SAP-REL 720,0,618 RFC-VER 3 1508269 MT-SL
+T:46580 Error in program 'wdtst64_user': ======> CPIC-CALL: 'CMRCV : rc=20
+
+LOCATION    CPIC (TCP/IP) on local host JDetlefsen
+ERROR       connection to partner '172.17.2.238:3300' broken
+TIME        Wed Jul 17 09:37:20 2024
+RELEASE     720
+COMPONENT   NI (network interface)
+VERSION     40
+RC          -6
+MODULE      nixxi.cpp
+LINE        5082
+DETAIL      NiIRead: P=172.17.2.238:3300; L=192.168.168.1:56244
+SYSTEM CALL recv
+ERRNO       10054
+ERRNO TEXT  WSAECONNRESET: Connection reset by peer
+COUNTER     5
+
+T:46580 Error in program 'wdtst64_user': Error RFCIO_ERROR_MESSAGE in abrfcio.c : 1972
+T:46580 Error in program 'wdtst64_user': <* RfcReceive [1] : returns 3:RFC_SYS_EXCEPTION
+T:46580 Error in program 'wdtst64_user': <* RfcCallReceive [1] : returns 3:RFC_SYS_EXCEPTION
+T:46580 Error in program 'wdtst64_user': <* RfcCall [1] : returns 1:RFC_FAILURE
+T:46580 Error in program 'wdtst64_user': <* RfcCallReceive [1] : returns 1:RFC_FAILURE
+
+**** ERROR file opened at 20240722 074318 Hora de verano romance, SAP-REL 720,0,618 RFC-VER 3 1508269 MT-SL
+T:64076 Error in program 'wdtst64_user': ======> Syntax error in program SAPLZTMM0018                            .
+T:64076 Error in program 'wdtst64_user': <* RfcReceive [1] : returns 3:RFC_SYS_EXCEPTION
+T:64076 Error in program 'wdtst64_user': <* RfcCallReceive [1] : returns 3:RFC_SYS_EXCEPTION
+T:64076 Error in program 'wdtst64_user': <* RfcCallReceive [1] : returns 18:RFC_INVALID_HANDLE
+T:64076 Error in program 'wdtst64_user': <* RfcCall [1] : returns 18:RFC_INVALID_HANDLE
+T:64076 Error in program 'wdtst64_user': <* RfcCall [1] : returns 18:RFC_INVALID_HANDLE
+T:64076 Error in program 'wdtst64_user': <* RfcCallReceive [1] : returns 18:RFC_INVALID_HANDLE
+>TS> Mon Jul 22 07:43:29 2024
+T:64076 Error in program 'wdtst64_user': <* RfcCallReceive [1] : returns 18:RFC_INVALID_HANDLE
+T:64076 Error in program 'wdtst64_user': <* RfcCall [1] : returns 18:RFC_INVALID_HANDLE
+T:64076 Error in program 'wdtst64_user': <* RfcCall [1] : returns 18:RFC_INVALID_HANDLE
+T:64076 Error in program 'wdtst64_user': <* RfcCallReceive [1] : returns 18:RFC_INVALID_HANDLE
+T:64076 Error in program 'wdtst64_user': <* RfcCallReceive [1] : returns 18:RFC_INVALID_HANDLE
+T:64076 Error in program 'wdtst64_user': <* RfcCall [1] : returns 18:RFC_INVALID_HANDLE
+T:64076 Error in program 'wdtst64_user': <* RfcCall [1] : returns 18:RFC_INVALID_HANDLE
+T:64076 Error in program 'wdtst64_user': <* RfcCallReceive [1] : returns 18:RFC_INVALID_HANDLE
+>TS> Mon Jul 22 07:43:39 2024
+T:64076 Error in program 'wdtst64_user': <* RfcCallReceive [1] : returns 18:RFC_INVALID_HANDLE
+T:64076 Error in program 'wdtst64_user': <* RfcCall [1] : returns 18:RFC_INVALID_HANDLE
+T:64076 Error in program 'wdtst64_user': <* RfcCall [1] : returns 18:RFC_INVALID_HANDLE
+T:64076 Error in program 'wdtst64_user': <* RfcCallReceive [1] : returns 18:RFC_INVALID_HANDLE
+T:64076 Error in program 'wdtst64_user': <* RfcCallReceive [1] : returns 18:RFC_INVALID_HANDLE
+T:64076 Error in program 'wdtst64_user': <* RfcCall [1] : returns 18:RFC_INVALID_HANDLE
+T:64076 Error in program 'wdtst64_user': <* RfcCall [1] : returns 18:RFC_INVALID_HANDLE
+T:64076 Error in program 'wdtst64_user': <* RfcCallReceive [1] : returns 18:RFC_INVALID_HANDLE
+T:64076 Error in program 'wdtst64_user': <* RfcCallReceive [1] : returns 18:RFC_INVALID_HANDLE
+T:64076 Error in program 'wdtst64_user': <* RfcCall [1] : returns 18:RFC_INVALID_HANDLE
+T:64076 Error in program 'wdtst64_user': <* RfcCall [1] : returns 18:RFC_INVALID_HANDLE
+T:64076 Error in program 'wdtst64_user': <* RfcCallReceive [1] : returns 18:RFC_INVALID_HANDLE
+T:64076 Error in program 'wdtst64_user': <* RfcCallReceive [1] : returns 18:RFC_INVALID_HANDLE
+T:64076 Error in program 'wdtst64_user': <* RfcCall [1] : returns 18:RFC_INVALID_HANDLE
+T:64076 Error in program 'wdtst64_user': <* RfcCall [1] : returns 18:RFC_INVALID_HANDLE
+T:64076 Error in program 'wdtst64_user': <* RfcCallReceive [1] : returns 18:RFC_INVALID_HANDLE
+T:64076 Error in program 'wdtst64_user': <* RfcCallReceive [1] : returns 18:RFC_INVALID_HANDLE
+T:64076 Error in program 'wdtst64_user': <* RfcCall [1] : returns 18:RFC_INVALID_HANDLE
+T:64076 Error in program 'wdtst64_user': <* RfcCall [1] : returns 18:RFC_INVALID_HANDLE
+T:64076 Error in program 'wdtst64_user': <* RfcCallReceive [1] : returns 18:RFC_INVALID_HANDLE
+T:64076 Error in program 'wdtst64_user': <* RfcCallReceive [1] : returns 18:RFC_INVALID_HANDLE
+T:64076 Error in program 'wdtst64_user': <* RfcCall [1] : returns 18:RFC_INVALID_HANDLE
+T:64076 Error in program 'wdtst64_user': <* RfcCall [1] : returns 18:RFC_INVALID_HANDLE
+T:64076 Error in program 'wdtst64_user': <* RfcCallReceive [1] : returns 18:RFC_INVALID_HANDLE
+T:64076 Error in program 'wdtst64_user': <* RfcCallReceive [1] : returns 18:RFC_INVALID_HANDLE
+T:64076 Error in program 'wdtst64_user': <* RfcCall [1] : returns 18:RFC_INVALID_HANDLE
+T:64076 Error in program 'wdtst64_user': <* RfcCall [1] : returns 18:RFC_INVALID_HANDLE
+T:64076 Error in program 'wdtst64_user': <* RfcCallReceive [1] : returns 18:RFC_INVALID_HANDLE
+T:64076 Error in program 'wdtst64_user': <* RfcCallReceive [1] : returns 18:RFC_INVALID_HANDLE
+T:64076 Error in program 'wdtst64_user': <* RfcCall [1] : returns 18:RFC_INVALID_HANDLE
+T:64076 Error in program 'wdtst64_user': <* RfcCall [1] : returns 18:RFC_INVALID_HANDLE
+T:64076 Error in program 'wdtst64_user': <* RfcCallReceive [1] : returns 18:RFC_INVALID_HANDLE
+T:64076 Error in program 'wdtst64_user': <* RfcCallReceive [1] : returns 18:RFC_INVALID_HANDLE
+T:64076 Error in program 'wdtst64_user': <* RfcCall [1] : returns 18:RFC_INVALID_HANDLE
+T:64076 Error in program 'wdtst64_user': <* RfcCall [1] : returns 18:RFC_INVALID_HANDLE
+T:64076 Error in program 'wdtst64_user': <* RfcCallReceive [1] : returns 18:RFC_INVALID_HANDLE
+T:64076 Error in program 'wdtst64_user': <* RfcCallReceive [1] : returns 18:RFC_INVALID_HANDLE
+T:64076 Error in program 'wdtst64_user': <* RfcCall [1] : returns 18:RFC_INVALID_HANDLE
+T:64076 Error in program 'wdtst64_user': <* RfcCall [1] : returns 18:RFC_INVALID_HANDLE
+T:64076 Error in program 'wdtst64_user': <* RfcCallReceive [1] : returns 18:RFC_INVALID_HANDLE
+T:64076 Error in program 'wdtst64_user': <* RfcCallReceive [1] : returns 18:RFC_INVALID_HANDLE
+T:64076 Error in program 'wdtst64_user': <* RfcCall [1] : returns 18:RFC_INVALID_HANDLE
+T:64076 Error in program 'wdtst64_user': <* RfcCall [1] : returns 18:RFC_INVALID_HANDLE
+T:64076 Error in program 'wdtst64_user': <* RfcCallReceive [1] : returns 18:RFC_INVALID_HANDLE
+T:64076 Error in program 'wdtst64_user': <* RfcCallReceive [1] : returns 18:RFC_INVALID_HANDLE
+T:64076 Error in program 'wdtst64_user': <* RfcCall [1] : returns 18:RFC_INVALID_HANDLE
+T:64076 Error in program 'wdtst64_user': <* RfcCall [1] : returns 18:RFC_INVALID_HANDLE
+T:64076 Error in program 'wdtst64_user': <* RfcCallReceive [1] : returns 18:RFC_INVALID_HANDLE
+T:64076 Error in program 'wdtst64_user': <* RfcCallReceive [1] : returns 18:RFC_INVALID_HANDLE
+T:64076 Error in program 'wdtst64_user': <* RfcCall [1] : returns 18:RFC_INVALID_HANDLE
+T:64076 Error in program 'wdtst64_user': <* RfcCall [1] : returns 18:RFC_INVALID_HANDLE
+T:64076 Error in program 'wdtst64_user': <* RfcCallReceive [1] : returns 18:RFC_INVALID_HANDLE
+
+**** ERROR file opened at 20240722 074616 Hora de verano romance, SAP-REL 720,0,618 RFC-VER 3 1508269 MT-SL
+T:57816 Error in program 'wdtst64_user': ======> Syntax error in program SAPLZTMM0018                            .
+T:57816 Error in program 'wdtst64_user': <* RfcReceive [1] : returns 3:RFC_SYS_EXCEPTION
+T:57816 Error in program 'wdtst64_user': <* RfcCallReceive [1] : returns 3:RFC_SYS_EXCEPTION
+T:57816 Error in program 'wdtst64_user': <* RfcCallReceive [1] : returns 18:RFC_INVALID_HANDLE
+T:57816 Error in program 'wdtst64_user': <* RfcCall [1] : returns 18:RFC_INVALID_HANDLE
+T:57816 Error in program 'wdtst64_user': <* RfcCall [1] : returns 18:RFC_INVALID_HANDLE
+T:57816 Error in program 'wdtst64_user': <* RfcCallReceive [1] : returns 18:RFC_INVALID_HANDLE
+>TS> Mon Jul 22 07:46:29 2024
+T:57816 Error in program 'wdtst64_user': <* RfcCallReceive [1] : returns 18:RFC_INVALID_HANDLE
+T:57816 Error in program 'wdtst64_user': <* RfcCall [1] : returns 18:RFC_INVALID_HANDLE
+T:57816 Error in program 'wdtst64_user': <* RfcCall [1] : returns 18:RFC_INVALID_HANDLE
+T:57816 Error in program 'wdtst64_user': <* RfcCallReceive [1] : returns 18:RFC_INVALID_HANDLE
+T:57816 Error in program 'wdtst64_user': <* RfcCallReceive [1] : returns 18:RFC_INVALID_HANDLE
+T:57816 Error in program 'wdtst64_user': <* RfcCall [1] : returns 18:RFC_INVALID_HANDLE
+T:57816 Error in program 'wdtst64_user': <* RfcCall [1] : returns 18:RFC_INVALID_HANDLE
+T:57816 Error in program 'wdtst64_user': <* RfcCallReceive [1] : returns 18:RFC_INVALID_HANDLE
+
+**** ERROR file opened at 20240722 074956 Hora de verano romance, SAP-REL 720,0,618 RFC-VER 3 1508269 MT-SL
+T:59156 Error in program 'wdtst64_user': ======> Syntax error in program SAPLZTMM0018                            .
+T:59156 Error in program 'wdtst64_user': <* RfcReceive [1] : returns 3:RFC_SYS_EXCEPTION
+T:59156 Error in program 'wdtst64_user': <* RfcCallReceive [1] : returns 3:RFC_SYS_EXCEPTION
+T:59156 Error in program 'wdtst64_user': <* RfcCallReceive [1] : returns 18:RFC_INVALID_HANDLE
+T:59156 Error in program 'wdtst64_user': <* RfcCall [1] : returns 18:RFC_INVALID_HANDLE
+T:59156 Error in program 'wdtst64_user': <* RfcCall [1] : returns 18:RFC_INVALID_HANDLE
+T:59156 Error in program 'wdtst64_user': <* RfcCallReceive [1] : returns 18:RFC_INVALID_HANDLE
+
+**** ERROR file opened at 20240829 140523 Hora de verano romance, SAP-REL 720,0,618 RFC-VER 3 1508269 MT-SL
+T:26712 Error in program 'wdtst64_user': ======> CPIC-CALL: 'CMRCV : rc=20
+
+LOCATION    CPIC (TCP/IP) on local host PTFD0177
+ERROR       connection to partner '172.17.2.238:3300' broken
+TIME        Thu Aug 29 14:05:23 2024
+RELEASE     720
+COMPONENT   NI (network interface)
+VERSION     40
+RC          -6
+MODULE      nixxi.cpp
+LINE        4599
+DETAIL      NiIWrite: P=172.17.2.238:3300; L=192.168.168.1:62826
+SYSTEM CALL WSASend
+ERRNO       10054
+ERRNO TEXT  WSAECONNRESET: Connection reset by peer
+COUNTER     5
+
+T:26712 Error in program 'wdtst64_user': Error RFCIO_ERROR_MESSAGE in abrfcio.c : 1972
+T:26712 Error in program 'wdtst64_user': <* RfcReceive [1] : returns 3:RFC_SYS_EXCEPTION
+T:26712 Error in program 'wdtst64_user': <* RfcCallReceive [1] : returns 3:RFC_SYS_EXCEPTION
+
+**** ERROR file opened at 20240911 125337 Hora de verano romance, SAP-REL 720,0,618 RFC-VER 3 1508269 MT-SL
+T:71708 Error in program 'wdtst64_user': ======> The function module is not active or does not contain any code.
+T:71708 Error in program 'wdtst64_user': <* RfcReceive [1] : returns 3:RFC_SYS_EXCEPTION
+T:71708 Error in program 'wdtst64_user': <* RfcCallReceive [1] : returns 3:RFC_SYS_EXCEPTION
+>TS> Wed Sep 11 12:53:39 2024
+T:71708 Error in program 'wdtst64_user': <* RfcCallReceive [1] : returns 18:RFC_INVALID_HANDLE
+T:71708 Error in program 'wdtst64_user': <* RfcCall [1] : returns 18:RFC_INVALID_HANDLE
+T:71708 Error in program 'wdtst64_user': <* RfcCall [1] : returns 18:RFC_INVALID_HANDLE
+T:71708 Error in program 'wdtst64_user': <* RfcCallReceive [1] : returns 18:RFC_INVALID_HANDLE
+>TS> Wed Sep 11 12:53:41 2024
+T:71708 Error in program 'wdtst64_user': <* RfcCallReceive [1] : returns 18:RFC_INVALID_HANDLE
+T:71708 Error in program 'wdtst64_user': <* RfcCall [1] : returns 18:RFC_INVALID_HANDLE
+T:71708 Error in program 'wdtst64_user': <* RfcCall [1] : returns 18:RFC_INVALID_HANDLE
+T:71708 Error in program 'wdtst64_user': <* RfcCallReceive [1] : returns 18:RFC_INVALID_HANDLE
+>TS> Wed Sep 11 12:53:43 2024
+T:71708 Error in program 'wdtst64_user': <* RfcCallReceive [1] : returns 18:RFC_INVALID_HANDLE
+T:71708 Error in program 'wdtst64_user': <* RfcCall [1] : returns 18:RFC_INVALID_HANDLE
+T:71708 Error in program 'wdtst64_user': <* RfcCall [1] : returns 18:RFC_INVALID_HANDLE
+T:71708 Error in program 'wdtst64_user': <* RfcCallReceive [1] : returns 18:RFC_INVALID_HANDLE
+>TS> Wed Sep 11 12:53:45 2024
+T:71708 Error in program 'wdtst64_user': <* RfcCallReceive [1] : returns 18:RFC_INVALID_HANDLE
+T:71708 Error in program 'wdtst64_user': <* RfcCall [1] : returns 18:RFC_INVALID_HANDLE
+T:71708 Error in program 'wdtst64_user': <* RfcCall [1] : returns 18:RFC_INVALID_HANDLE
+T:71708 Error in program 'wdtst64_user': <* RfcCallReceive [1] : returns 18:RFC_INVALID_HANDLE
+>TS> Wed Sep 11 12:53:47 2024
+T:71708 Error in program 'wdtst64_user': <* RfcCallReceive [1] : returns 18:RFC_INVALID_HANDLE
+T:71708 Error in program 'wdtst64_user': <* RfcCall [1] : returns 18:RFC_INVALID_HANDLE
+T:71708 Error in program 'wdtst64_user': <* RfcCall [1] : returns 18:RFC_INVALID_HANDLE
+T:71708 Error in program 'wdtst64_user': <* RfcCallReceive [1] : returns 18:RFC_INVALID_HANDLE
+>TS> Wed Sep 11 12:53:49 2024
+T:71708 Error in program 'wdtst64_user': <* RfcCallReceive [1] : returns 18:RFC_INVALID_HANDLE
+T:71708 Error in program 'wdtst64_user': <* RfcCall [1] : returns 18:RFC_INVALID_HANDLE
+T:71708 Error in program 'wdtst64_user': <* RfcCall [1] : returns 18:RFC_INVALID_HANDLE
+T:71708 Error in program 'wdtst64_user': <* RfcCallReceive [1] : returns 18:RFC_INVALID_HANDLE
+>TS> Wed Sep 11 12:53:51 2024
+T:71708 Error in program 'wdtst64_user': <* RfcCallReceive [1] : returns 18:RFC_INVALID_HANDLE
+T:71708 Error in program 'wdtst64_user': <* RfcCall [1] : returns 18:RFC_INVALID_HANDLE
+T:71708 Error in program 'wdtst64_user': <* RfcCall [1] : returns 18:RFC_INVALID_HANDLE
+T:71708 Error in program 'wdtst64_user': <* RfcCallReceive [1] : returns 18:RFC_INVALID_HANDLE
+>TS> Wed Sep 11 12:53:53 2024
+T:71708 Error in program 'wdtst64_user': <* RfcCallReceive [1] : returns 18:RFC_INVALID_HANDLE
+T:71708 Error in program 'wdtst64_user': <* RfcCall [1] : returns 18:RFC_INVALID_HANDLE
+T:71708 Error in program 'wdtst64_user': <* RfcCall [1] : returns 18:RFC_INVALID_HANDLE
+T:71708 Error in program 'wdtst64_user': <* RfcCallReceive [1] : returns 18:RFC_INVALID_HANDLE
+>TS> Wed Sep 11 12:53:55 2024
+T:71708 Error in program 'wdtst64_user': <* RfcCallReceive [1] : returns 18:RFC_INVALID_HANDLE
+T:71708 Error in program 'wdtst64_user': <* RfcCall [1] : returns 18:RFC_INVALID_HANDLE
+T:71708 Error in program 'wdtst64_user': <* RfcCall [1] : returns 18:RFC_INVALID_HANDLE
+T:71708 Error in program 'wdtst64_user': <* RfcCallReceive [1] : returns 18:RFC_INVALID_HANDLE
+>TS> Wed Sep 11 12:53:57 2024
+T:71708 Error in program 'wdtst64_user': <* RfcCallReceive [1] : returns 18:RFC_INVALID_HANDLE
+T:71708 Error in program 'wdtst64_user': <* RfcCall [1] : returns 18:RFC_INVALID_HANDLE
+T:71708 Error in program 'wdtst64_user': <* RfcCall [1] : returns 18:RFC_INVALID_HANDLE
+T:71708 Error in program 'wdtst64_user': <* RfcCallReceive [1] : returns 18:RFC_INVALID_HANDLE
+>TS> Wed Sep 11 12:53:59 2024
+T:71708 Error in program 'wdtst64_user': <* RfcCallReceive [1] : returns 18:RFC_INVALID_HANDLE
+T:71708 Error in program 'wdtst64_user': <* RfcCall [1] : returns 18:RFC_INVALID_HANDLE
+T:71708 Error in program 'wdtst64_user': <* RfcCall [1] : returns 18:RFC_INVALID_HANDLE
+T:71708 Error in program 'wdtst64_user': <* RfcCallReceive [1] : returns 18:RFC_INVALID_HANDLE
+>TS> Wed Sep 11 12:54:01 2024
+T:71708 Error in program 'wdtst64_user': <* RfcCallReceive [1] : returns 18:RFC_INVALID_HANDLE
+T:71708 Error in program 'wdtst64_user': <* RfcCall [1] : returns 18:RFC_INVALID_HANDLE
+T:71708 Error in program 'wdtst64_user': <* RfcCall [1] : returns 18:RFC_INVALID_HANDLE
+T:71708 Error in program 'wdtst64_user': <* RfcCallReceive [1] : returns 18:RFC_INVALID_HANDLE
+>TS> Wed Sep 11 12:54:03 2024
+T:71708 Error in program 'wdtst64_user': <* RfcCallReceive [1] : returns 18:RFC_INVALID_HANDLE
+T:71708 Error in program 'wdtst64_user': <* RfcCall [1] : returns 18:RFC_INVALID_HANDLE
+T:71708 Error in program 'wdtst64_user': <* RfcCall [1] : returns 18:RFC_INVALID_HANDLE
+T:71708 Error in program 'wdtst64_user': <* RfcCallReceive [1] : returns 18:RFC_INVALID_HANDLE
+>TS> Wed Sep 11 12:54:05 2024
+T:71708 Error in program 'wdtst64_user': <* RfcCallReceive [1] : returns 18:RFC_INVALID_HANDLE
+T:71708 Error in program 'wdtst64_user': <* RfcCall [1] : returns 18:RFC_INVALID_HANDLE
+T:71708 Error in program 'wdtst64_user': <* RfcCall [1] : returns 18:RFC_INVALID_HANDLE
+T:71708 Error in program 'wdtst64_user': <* RfcCallReceive [1] : returns 18:RFC_INVALID_HANDLE
+>TS> Wed Sep 11 12:54:07 2024
+T:71708 Error in program 'wdtst64_user': <* RfcCallReceive [1] : returns 18:RFC_INVALID_HANDLE
+T:71708 Error in program 'wdtst64_user': <* RfcCall [1] : returns 18:RFC_INVALID_HANDLE
+T:71708 Error in program 'wdtst64_user': <* RfcCall [1] : returns 18:RFC_INVALID_HANDLE
+T:71708 Error in program 'wdtst64_user': <* RfcCallReceive [1] : returns 18:RFC_INVALID_HANDLE
+>TS> Wed Sep 11 12:54:09 2024
+T:71708 Error in program 'wdtst64_user': <* RfcCallReceive [1] : returns 18:RFC_INVALID_HANDLE
+T:71708 Error in program 'wdtst64_user': <* RfcCall [1] : returns 18:RFC_INVALID_HANDLE
+T:71708 Error in program 'wdtst64_user': <* RfcCall [1] : returns 18:RFC_INVALID_HANDLE
+T:71708 Error in program 'wdtst64_user': <* RfcCallReceive [1] : returns 18:RFC_INVALID_HANDLE
+>TS> Wed Sep 11 12:54:11 2024
+T:71708 Error in program 'wdtst64_user': <* RfcCallReceive [1] : returns 18:RFC_INVALID_HANDLE
+T:71708 Error in program 'wdtst64_user': <* RfcCall [1] : returns 18:RFC_INVALID_HANDLE
+T:71708 Error in program 'wdtst64_user': <* RfcCall [1] : returns 18:RFC_INVALID_HANDLE
+T:71708 Error in program 'wdtst64_user': <* RfcCallReceive [1] : returns 18:RFC_INVALID_HANDLE
+>TS> Wed Sep 11 12:54:13 2024
+T:71708 Error in program 'wdtst64_user': <* RfcCallReceive [1] : returns 18:RFC_INVALID_HANDLE
+T:71708 Error in program 'wdtst64_user': <* RfcCall [1] : returns 18:RFC_INVALID_HANDLE
+T:71708 Error in program 'wdtst64_user': <* RfcCall [1] : returns 18:RFC_INVALID_HANDLE
+T:71708 Error in program 'wdtst64_user': <* RfcCallReceive [1] : returns 18:RFC_INVALID_HANDLE
+T:71708 Error in program 'wdtst64_user': <* RfcCallReceive [1] : returns 18:RFC_INVALID_HANDLE
+T:71708 Error in program 'wdtst64_user': <* RfcCall [1] : returns 18:RFC_INVALID_HANDLE
+T:71708 Error in program 'wdtst64_user': <* RfcCall [1] : returns 18:RFC_INVALID_HANDLE
+T:71708 Error in program 'wdtst64_user': <* RfcCallReceive [1] : returns 18:RFC_INVALID_HANDLE
+
+**** ERROR file opened at 20240911 130134 Hora de verano romance, SAP-REL 720,0,618 RFC-VER 3 1508269 MT-SL
+T:71500 Error in program 'wdtst64_user': ======> The function module is not active or does not contain any code.
+T:71500 Error in program 'wdtst64_user': <* RfcReceive [1] : returns 3:RFC_SYS_EXCEPTION
+T:71500 Error in program 'wdtst64_user': <* RfcCallReceive [1] : returns 3:RFC_SYS_EXCEPTION
+T:71500 Error in program 'wdtst64_user': <* RfcCallReceive [1] : returns 18:RFC_INVALID_HANDLE
+T:71500 Error in program 'wdtst64_user': <* RfcCall [1] : returns 18:RFC_INVALID_HANDLE
+T:71500 Error in program 'wdtst64_user': <* RfcCall [1] : returns 18:RFC_INVALID_HANDLE
+T:71500 Error in program 'wdtst64_user': <* RfcCallReceive [1] : returns 18:RFC_INVALID_HANDLE
+>TS> Wed Sep 11 13:01:48 2024
+T:71500 Error in program 'wdtst64_user': <* RfcCallReceive [1] : returns 18:RFC_INVALID_HANDLE
+T:71500 Error in program 'wdtst64_user': <* RfcCall [1] : returns 18:RFC_INVALID_HANDLE
+T:71500 Error in program 'wdtst64_user': <* RfcCall [1] : returns 18:RFC_INVALID_HANDLE
+T:71500 Error in program 'wdtst64_user': <* RfcCallReceive [1] : returns 18:RFC_INVALID_HANDLE
+T:71500 Error in program 'wdtst64_user': <* RfcCallReceive [1] : returns 18:RFC_INVALID_HANDLE
+T:71500 Error in program 'wdtst64_user': <* RfcCall [1] : returns 18:RFC_INVALID_HANDLE
+T:71500 Error in program 'wdtst64_user': <* RfcCall [1] : returns 18:RFC_INVALID_HANDLE
+T:71500 Error in program 'wdtst64_user': <* RfcCallReceive [1] : returns 18:RFC_INVALID_HANDLE
+>TS> Wed Sep 11 13:02:04 2024
+T:71500 Error in program 'wdtst64_user': <* RfcCallReceive [1] : returns 18:RFC_INVALID_HANDLE
+T:71500 Error in program 'wdtst64_user': <* RfcCall [1] : returns 18:RFC_INVALID_HANDLE
+T:71500 Error in program 'wdtst64_user': <* RfcCall [1] : returns 18:RFC_INVALID_HANDLE
+T:71500 Error in program 'wdtst64_user': <* RfcCallReceive [1] : returns 18:RFC_INVALID_HANDLE
+T:71500 Error in program 'wdtst64_user': <* RfcCallReceive [1] : returns 18:RFC_INVALID_HANDLE
+T:71500 Error in program 'wdtst64_user': <* RfcCall [1] : returns 18:RFC_INVALID_HANDLE
+T:71500 Error in program 'wdtst64_user': <* RfcCall [1] : returns 18:RFC_INVALID_HANDLE
+T:71500 Error in program 'wdtst64_user': <* RfcCallReceive [1] : returns 18:RFC_INVALID_HANDLE
+
+**** ERROR file opened at 20240911 130613 Hora de verano romance, SAP-REL 720,0,618 RFC-VER 3 1508269 MT-SL
+T:84824 Error in program 'wdtst64_user': ======> The function module is not active or does not contain any code.
+T:84824 Error in program 'wdtst64_user': <* RfcReceive [1] : returns 3:RFC_SYS_EXCEPTION
+T:84824 Error in program 'wdtst64_user': <* RfcCallReceive [1] : returns 3:RFC_SYS_EXCEPTION
+T:84824 Error in program 'wdtst64_user': <* RfcCallReceive [1] : returns 18:RFC_INVALID_HANDLE
+T:84824 Error in program 'wdtst64_user': <* RfcCall [1] : returns 18:RFC_INVALID_HANDLE
+T:84824 Error in program 'wdtst64_user': <* RfcCall [1] : returns 18:RFC_INVALID_HANDLE
+T:84824 Error in program 'wdtst64_user': <* RfcCallReceive [1] : returns 18:RFC_INVALID_HANDLE
+
+**** ERROR file opened at 20240911 130853 Hora de verano romance, SAP-REL 720,0,618 RFC-VER 3 1508269 MT-SL
+T:85612 Error in program 'wdtst64_user': ======> The function module is not active or does not contain any code.
+T:85612 Error in program 'wdtst64_user': <* RfcReceive [1] : returns 3:RFC_SYS_EXCEPTION
+T:85612 Error in program 'wdtst64_user': <* RfcCallReceive [1] : returns 3:RFC_SYS_EXCEPTION
+>TS> Wed Sep 11 13:09:36 2024
+T:85612 Error in program 'wdtst64_user': <* RfcCallReceive [1] : returns 18:RFC_INVALID_HANDLE
+T:85612 Error in program 'wdtst64_user': <* RfcCall [1] : returns 18:RFC_INVALID_HANDLE
+T:85612 Error in program 'wdtst64_user': <* RfcCall [1] : returns 18:RFC_INVALID_HANDLE
+T:85612 Error in program 'wdtst64_user': <* RfcCallReceive [1] : returns 18:RFC_INVALID_HANDLE
+>TS> Wed Sep 11 13:09:45 2024
+T:85612 Error in program 'wdtst64_user': <* RfcCallReceive [1] : returns 18:RFC_INVALID_HANDLE
+T:85612 Error in program 'wdtst64_user': <* RfcCall [1] : returns 18:RFC_INVALID_HANDLE
+T:85612 Error in program 'wdtst64_user': <* RfcCall [1] : returns 18:RFC_INVALID_HANDLE
+T:85612 Error in program 'wdtst64_user': <* RfcCallReceive [1] : returns 18:RFC_INVALID_HANDLE
+T:85612 Error in program 'wdtst64_user': <* RfcCallReceive [1] : returns 18:RFC_INVALID_HANDLE
+T:85612 Error in program 'wdtst64_user': <* RfcCall [1] : returns 18:RFC_INVALID_HANDLE
+T:85612 Error in program 'wdtst64_user': <* RfcCall [1] : returns 18:RFC_INVALID_HANDLE
+T:85612 Error in program 'wdtst64_user': <* RfcCallReceive [1] : returns 18:RFC_INVALID_HANDLE
+>TS> Wed Sep 11 13:09:52 2024
+T:85612 Error in program 'wdtst64_user': <* RfcCallReceive [1] : returns 18:RFC_INVALID_HANDLE
+T:85612 Error in program 'wdtst64_user': <* RfcCall [1] : returns 18:RFC_INVALID_HANDLE
+T:85612 Error in program 'wdtst64_user': <* RfcCall [1] : returns 18:RFC_INVALID_HANDLE
+T:85612 Error in program 'wdtst64_user': <* RfcCallReceive [1] : returns 18:RFC_INVALID_HANDLE
+
+**** ERROR file opened at 20250116 122526 Hora estándar de Argentina, SAP-REL 720,0,618 RFC-VER 3 1508269 MT-SL
+T:14000 Error in program 'EAN_Locos': ======> SAP_CMINIT3 : rc=20 > Connect to SAP gateway failed
+Connect_PM  GWHOST=172.17.2.254, GWSERV=sapgw00, SYSNR=00
+
+LOCATION    CPIC (TCP/IP) on local host PTFD0177
+ERROR       partner '172.17.2.254:3300' not reached
+TIME        Thu Jan 16 12:25:26 2025
+RELEASE     720
+COMPONENT   NI (network interface)
+VERSION     40
+RC          -10
+MODULE      nixxi.cpp
+LINE        3283
+DETAIL      NiPConnect2: 172.17.2.254:3300
+SYSTEM CALL connect
+ERRNO       10060
+ERRNO TEXT  WSAETIMEDOUT: Connection timed out
+COUNTER     3
+
+>TS> Thu Jan 16 12:25:27 2025
+T:14000 Error in program 'EAN_Locos': ======> 
+
+>>> RfcOpenEx ...
+ Got following connect_param string: 
+   TYPE=3 CLIENT=100 USER=RFCUSER PASSWD=******* LANG=ES ASHOST=172.17.2.254 SYSNR=00 
+<<< RfcOpenEx failed
+
+
+
+**** ERROR file opened at 20250116 122653 Hora estándar de Argentina, SAP-REL 720,0,618 RFC-VER 3 1508269 MT-SL
+T:23492 Error in program 'EAN_Locos': ======> SAP_CMINIT3 : rc=20 > Connect to SAP gateway failed
+Connect_PM  GWHOST=172.17.2.254, GWSERV=sapgw00, SYSNR=00
+
+LOCATION    CPIC (TCP/IP) on local host PTFD0177
+ERROR       partner '172.17.2.254:3300' not reached
+TIME        Thu Jan 16 12:26:53 2025
+RELEASE     720
+COMPONENT   NI (network interface)
+VERSION     40
+RC          -10
+MODULE      nixxi.cpp
+LINE        3283
+DETAIL      NiPConnect2: 172.17.2.254:3300
+SYSTEM CALL connect
+ERRNO       10060
+ERRNO TEXT  WSAETIMEDOUT: Connection timed out
+COUNTER     3
+
+T:23492 Error in program 'EAN_Locos': ======> 
+
+>>> RfcOpenEx ...
+ Got following connect_param string: 
+   TYPE=3 CLIENT=100 USER=RFCUSER PASSWD=******* LANG=ES ASHOST=172.17.2.254 SYSNR=00 
+<<< RfcOpenEx failed
+
+
+
+**** ERROR file opened at 20250917 103214 Hora de verano romance, SAP-REL 720,0,618 RFC-VER 3 1508269 MT-SL
+T:38004 Error in program 'EAN_Locos': ======> SAP_CMINIT3 : rc=20 > Connect to SAP gateway failed
+Connect_PM  GWHOST=172.17.2.254, GWSERV=sapgw00, SYSNR=00
+
+LOCATION    CPIC (TCP/IP) on local host PTFD0177
+ERROR       partner '172.17.2.254:3300' not reached
+TIME        Wed Sep 17 10:32:14 2025
+RELEASE     720
+COMPONENT   NI (network interface)
+VERSION     40
+RC          -10
+MODULE      nixxi.cpp
+LINE        3283
+DETAIL      NiPConnect2: 172.17.2.254:3300
+SYSTEM CALL connect
+ERRNO       10060
+ERRNO TEXT  WSAETIMEDOUT: Connection timed out
+COUNTER     3
+
+T:38004 Error in program 'EAN_Locos': ======> 
+
+>>> RfcOpenEx ...
+ Got following connect_param string: 
+   TYPE=3 CLIENT=100 USER=RFCUSER PASSWD=******* LANG=ES ASHOST=172.17.2.254 SYSNR=00 
+<<< RfcOpenEx failed
+
+
+
+**** ERROR file opened at 20260113 105304 Hora estándar romance, SAP-REL 720,0,618 RFC-VER 3 1508269 MT-SL
+T:28424 Error in program 'wdtst64_user': ======> SAP_CMINIT3 : rc=20 > Connect to SAP gateway failed
+Connect_PM  GWHOST=172.17.22.253, GWSERV=sapgw00, SYSNR=00
+
+LOCATION    CPIC (TCP/IP) on local host PTFD0177
+ERROR       partner '172.17.22.253:3300' not reached
+TIME        Tue Jan 13 10:53:04 2026
+RELEASE     720
+COMPONENT   NI (network interface)
+VERSION     40
+RC          -10
+MODULE      nixxi.cpp
+LINE        3283
+DETAIL      NiPConnect2: 172.17.22.253:3300
+SYSTEM CALL connect
+ERRNO       10060
+ERRNO TEXT  WSAETIMEDOUT: Connection timed out
+COUNTER     3
+
+T:28424 Error in program 'wdtst64_user': ======> 
+
+>>> RfcOpenEx ...
+ Got following connect_param string: 
+   TYPE=3 CLIENT=100 USER=RFCUSER PASSWD=******* LANG=ES ASHOST=172.17.22.253 SYSNR=00 
+<<< RfcOpenEx failed
+
+

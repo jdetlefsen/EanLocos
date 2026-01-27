@@ -1,0 +1,30 @@
+[EAN]
+
+Inicial = 8445008000010
+
+Final = 8445008999994
+
+Actual =844500800122
+ 
+[TARIFAS]
+
+58 España = 109932
+
+59 Italia = 102446
+
+60 Francia = 114087
+
+61 UK = 110740
+
+62 Intercompani = 110030
+
+63 Alemania = 115661
+
+64 Países bajos = 110939
+
+65 Bélgica = 114714
+ 
+[COLUMNAS]
+
+NO CARACTERISTICAS = ['COL_ID', 'COL_CodigoSAP', 'COL_Dumy', 'BISMT', 'BISMT_Final', 'MATNR', 'Precio', 'Precio_configurado', 'Precio_configurable', 'NTGEW', 'BRGEW', 'GEWEI', 'VOLUM', 'VOLEH', 'EAN11', 'MEINS', 'LANGU_ES', 'LANGU_EN', 'LANGU_AL', 'LANGU_FR', 'LANGU_IT', 'EAN', 'COL_Nombre']
+

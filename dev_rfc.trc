@@ -1,0 +1,83 @@
+
+**** ERROR file opened at 20240710 104849 Hora de verano romance, SAP-REL 720,0,618 RFC-VER 3 1508269 MT-SL
+T:56612 Error in program 'WinDev64Local': ======> Name or password is incorrect (repeat logon)
+T:56612 Error in program 'WinDev64Local': <* RfcReceive [1] : returns 3:RFC_SYS_EXCEPTION
+T:56612 Error in program 'WinDev64Local': ======> 
+
+>>> RfcOpenEx ...
+ Got following connect_param string: 
+   TYPE=3 CLIENT=100 USER=developer PASSWD=******* LANG=EN ASHOST=172.17.2.238 SYSNR=00 
+<<< RfcOpenEx failed
+
+
+
+**** ERROR file opened at 20240711 112523 Hora de verano romance, SAP-REL 720,0,618 RFC-VER 3 1508269 MT-SL
+T:14756 Error in program 'WinDev64Local': ======> Name or password is incorrect (repeat logon)
+T:14756 Error in program 'WinDev64Local': <* RfcReceive [2] : returns 3:RFC_SYS_EXCEPTION
+T:14756 Error in program 'WinDev64Local': ======> 
+
+>>> RfcOpenEx ...
+ Got following connect_param string: 
+   TYPE=3 CLIENT=100 USER=developer PASSWD=******* LANG=EN ASHOST=172.17.2.238 SYSNR=00 
+<<< RfcOpenEx failed
+
+
+>TS> Thu Jul 11 11:25:31 2024
+T:14756 Error in program 'WinDev64Local': ======> Name or password is incorrect (repeat logon)
+T:14756 Error in program 'WinDev64Local': <* RfcReceive [3] : returns 3:RFC_SYS_EXCEPTION
+T:14756 Error in program 'WinDev64Local': ======> 
+
+>>> RfcOpenEx ...
+ Got following connect_param string: 
+   TYPE=3 CLIENT=100 USER=developer PASSWD=******* LANG=EN ASHOST=172.17.2.238 SYSNR=00 
+<<< RfcOpenEx failed
+
+
+
+**** ERROR file opened at 20240711 141651 Hora de verano romance, SAP-REL 720,0,618 RFC-VER 3 1508269 MT-SL
+T:14756 Error in program 'WinDev64Local': ======> Nombre o clave de acceso incorrectos (repita la entrada al sistema)
+T:14756 Error in program 'WinDev64Local': <* RfcReceive [5] : returns 3:RFC_SYS_EXCEPTION
+T:14756 Error in program 'WinDev64Local': ======> 
+
+>>> RfcOpenEx ...
+ Got following connect_param string: 
+   TYPE=3 CLIENT=100 USER=developer PASSWD=******* ASHOST=172.17.2.238 SYSNR=00 
+<<< RfcOpenEx failed
+
+
+
+**** ERROR file opened at 20240905 092013 Hora de verano romance, SAP-REL 720,0,618 RFC-VER 3 1508269 MT-SL
+T:47064 Error in program 'WinDev64Local': ======> Name or password is incorrect (repeat logon)
+T:47064 Error in program 'WinDev64Local': <* RfcReceive [1] : returns 3:RFC_SYS_EXCEPTION
+T:47064 Error in program 'WinDev64Local': ======> 
+
+>>> RfcOpenEx ...
+ Got following connect_param string: 
+   TYPE=3 CLIENT=100 USER=developer PASSWD=******* LANG=EN ASHOST=172.17.2.238 SYSNR=00 
+<<< RfcOpenEx failed
+
+
+
+**** ERROR file opened at 20240905 092030 Hora de verano romance, SAP-REL 720,0,618 RFC-VER 3 1508269 MT-SL
+T:47064 Error in program 'WinDev64Local': ======> Name or password is incorrect (repeat logon)
+T:47064 Error in program 'WinDev64Local': <* RfcReceive [2] : returns 3:RFC_SYS_EXCEPTION
+T:47064 Error in program 'WinDev64Local': ======> 
+
+>>> RfcOpenEx ...
+ Got following connect_param string: 
+   TYPE=3 CLIENT=100 USER=developer PASSWD=******* LANG=EN ASHOST=172.17.2.238 SYSNR=00 
+<<< RfcOpenEx failed
+
+
+
+**** ERROR file opened at 20240911 110238 Hora de verano romance, SAP-REL 720,0,618 RFC-VER 3 1508269 MT-SL
+T:8048 Error in program 'WinDev64Local': ======> Name or password is incorrect (repeat logon)
+T:8048 Error in program 'WinDev64Local': <* RfcReceive [2] : returns 3:RFC_SYS_EXCEPTION
+T:8048 Error in program 'WinDev64Local': ======> 
+
+>>> RfcOpenEx ...
+ Got following connect_param string: 
+   TYPE=3 CLIENT=100 USER=developer PASSWD=******* LANG=EN ASHOST=172.17.2.238 SYSNR=00 
+<<< RfcOpenEx failed
+
+
